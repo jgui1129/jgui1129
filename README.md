@@ -2,8 +2,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jgui1129&label=Profile%20views&color=0e75b6&style=flat" alt="jgui1129" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jgui1129" alt="jgui1129" /></a> </p>
-
 - 🔭 I’m currently working on **UP-TO-DATE Internal Systems**
 
 - 🌱 I’m currently learning **Flutter**
